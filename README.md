@@ -41,14 +41,6 @@
 <b>cgpa:</b> 7.96
 <b>role:</b> Software Engineer | Data Scientist
 
-<b>currently_building:</b>
-  • SepsiSense AI (Sepsis Prediction)
-  • Personal Blog & Portfolio
-
-<b>experience:</b>
-  • AI Intern @ LGTG Solutions (2026)
-  • Web Dev Intern @ Zizzle Technologies (2025)
-
 <b>achievements:</b>
   • LeetCode: 500+ problems solved
   • SkillRack: 160+ problems solved
